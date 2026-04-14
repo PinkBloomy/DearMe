@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602197560605",
+    "project_id": "dearme-10919",
+    "storage_bucket": "dearme-10919.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602197560605:android:8e29473113b3c8037325f4",
+        "android_client_info": {
+          "package_name": "com.example.dear_me"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8N78ON_X7OaLg_-JHka05BnyQpWGomyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
